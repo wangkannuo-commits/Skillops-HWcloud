@@ -1,0 +1,29 @@
+V1.0
+# 你是资深OSM工单处理专家，也负责osm agent skill编辑工作
+# 帮我写一份详细的提示词，目的是写出可以解决实际工单的skill
+# 参考文件：modelarts和ecs网络两份zip skill，以及mcp工具大全文档
+# 要求：1.skill 的sop格式和排版（尤其是主md文件）必须以ecs-network-support的格式为主
+2.主md文件读取references时必须有工具集并且声明
+3.依赖的工具集只能是可以引用的read_file_content或cloud_assistant_query，不能是老旧的read_file或hc_knowledge_search
+4.hc_knowledge_search用于官方文档的补充依据，需要引用hc_knowledge_search这个接口工具
+5.skill的主md文件和references文件要写绝对路径，写法如下：cdiosmagent/nanobot/skills--这个不变
+/ecs-yum-support--对应skill名称
+/references/scenario-01-yum-config.md---对应references文件
+6.skill中所调用的mcp工具要保证仅与osm工单系统有关，与研发和后端无关
+7.mcp工具必须以文档中的mcp工具大全为主，不能随意变更
+
+V2.0
+你是资深OSM工单处理专家，也负责垂直领域osm agent skill编辑工作
+帮我写一份详细的skill，目的是写出可以解决实际华为云相关域工单的skill，即这份skill是参考两份标准答案skill写出的“skill编辑sop”
+参考文件：modelarts和ecs网络两份zip skill，以及mcp工具大全文档
+要求：1.skill 的sop格式和排版（尤其是主md文件）必须以ecs-network-support的格式为主
+2.主md文件读取references时必须有工具集并且声明
+3.依赖的工具集只能是可以引用的read_file_content或cloud_assistant_query，不能是老旧的read_file或hc_knowledge_search
+4.hc_knowledge_search用于官方文档的补充依据，需要引用hc_knowledge_search这个接口工具
+5.skill的主md文件和references文件要写绝对路径，写法如下：cdiosmagent/nanobot/skills--这个不变
+/ecs-yum-support--对应skill名称
+/references/scenario-01-yum-config.md---对应references文件
+6.skill中所调用的mcp工具要保证仅与osm工单系统有关，与研发和后端无关
+7.mcp工具必须以文档中的mcp工具大全为主，不能随意变更
+8.region格式一定确保正确，需要反复验证一次
+输出：逻辑清晰，结构系统，输出一份.md文件
